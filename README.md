@@ -3,8 +3,8 @@
 跨项目人格理论公共层：公式（v8e 冻结参数）+ 暴露量—稳健性配平模型 + 三维成就螺线数据与浏览器渲染壳。
 参照 `canvas-kit` 的多包单仓模式，**Web 线与 Python 线各自发版**：
 
-- Web 线：`v0.1.4` → `@huihuangex/personality-core`、`@huihuangex/personality-vue`
-- Python 线：`py-v0.1.1` → `personality-kit-py`
+- Web 线：`v0.1.5` → `@huihuangex/personality-core`、`@huihuangex/personality-vue`
+- Python 线：`py-v0.1.2` → `personality-kit-py`
 
 ## 包结构
 

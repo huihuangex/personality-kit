@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "personality-kit-py"
-version = "0.1.0"
+version = "0.1.1"
 description = "MBTI 人格理论公式与三维成就螺线数据生成（v8e 冻结参数）"
 requires-python = ">=3.9"
 dependencies = ["numpy>=1.20"]

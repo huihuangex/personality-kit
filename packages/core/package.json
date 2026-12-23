@@ -1,6 +1,6 @@
 {
   "name": "@huihuangex/personality-core",
-  "version": "0.1.0",
+  "version": "0.1.4",
   "private": true,
   "type": "module",
   "description": "personality-kit 纯逻辑核心：人格理论公式（v8e 冻结参数）+ 类型契约",
