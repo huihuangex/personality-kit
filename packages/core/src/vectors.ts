@@ -5,7 +5,7 @@
  * 旋转到人格主轴方向。移植自 人格理论/backend/common.py 的 rotation_matrix（第 87-108 行）。
  */
 
-import type { Vec3 } from './types';
+import type { Vec3 } from './types.js';
 
 /** 3×3 行主序矩阵（9 个元素） */
 export type Mat3 = [number, number, number, number, number, number, number, number, number];

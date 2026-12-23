@@ -1,20 +1,26 @@
 # personality-kit
 
-跨项目人格理论公共层：公式（v8e 冻结参数）+ 三维成就螺线数据与浏览器渲染壳。
+跨项目人格理论公共层：公式（v8e 冻结参数）+ 暴露量—稳健性配平模型 + 三维成就螺线数据与浏览器渲染壳。
 参照 `canvas-kit` 的多包单仓模式，**Web 线与 Python 线各自发版**：
 
-- Web 线：`v0.1.3` → `@huihuangex/personality-core`、`@huihuangex/personality-vue`
-- Python 线：`py-v0.1.0` → `personality-kit-py`
+- Web 线：`v0.1.4` → `@huihuangex/personality-core`、`@huihuangex/personality-vue`
+- Python 线：`py-v0.1.1` → `personality-kit-py`
 
 ## 包结构
 
 ```text
 packages/
-  core/    # 纯 TS、零框架依赖：人格公式 + 冻结常量 + 类型契约（与 Python common.py 同源）
+  core/    # 纯 TS、零框架依赖：人格公式 + 冻结常量 + 暴击配平模型 + 类型契约（与 Python 同源）
   vue/     # Vue 3 三维成就螺线壳 SpiralChart（props 驱动，宿主提供 plotly.js）
-  python/  # common.py（唯一公式源）+ data/optimized_params.txt（v8e）
+  python/  # common.py（唯一公式源）+ crit.py（暴击配平模型）+ data/optimized_params.txt（v8e）
            # + spiral_traces.py（单类型 JSON / 16 型叠加 / 独立交互 HTML）
 ```
+
+## 暴击配平模型（暴露量—稳健性）
+
+`critFor(mbti)` / `personality_kit.crit_for(mbti)` 由 MBTI 查表给出行动频率 `f` 与对象广度 `b`，
+导出暴露量 `n = f·b·T·ρ`、预算守恒 `2c + d = B` 下的风险调整最优暴击率 `c*` 与暴击伤害 `d*`、
+成就期望、稳定性及配平建议（`rate` / `balanced` / `damage`）。两端 v1 参数与 16 型结果由跨语言 golden 对齐。
 
 ## 消费方式
 

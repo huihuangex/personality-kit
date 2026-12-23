@@ -1,5 +1,5 @@
-import { ALL_TYPES, FI_CLOSURE_BOOST, FUNCTION_STACKS, FUNC_HALF_WEIGHT, J_TYPES, L, BETA, NSE_XY_SCALE, NI_PROPAGATION_LOSS, OMEGA, PERCEPTION_FUNCS, PT_TYPES, SPIRAL, THETAS_RAD, WEIGHTS, } from './constants';
-import { angleDeg, applyMatrix, rotationMatrix } from './vectors';
+import { ALL_TYPES, FI_CLOSURE_BOOST, FUNCTION_STACKS, FUNC_HALF_WEIGHT, J_TYPES, L, BETA, NSE_XY_SCALE, NI_PROPAGATION_LOSS, OMEGA, PERCEPTION_FUNCS, PT_TYPES, SPIRAL, THETAS_RAD, WEIGHTS, } from './constants.js';
+import { angleDeg, applyMatrix, rotationMatrix } from './vectors.js';
 /** 轨迹采样点数（与 Python 端 N_POINTS 一致） */
 const TRAJ_POINTS = 1500;
 /** 体积积分采样点数（与 Python 端 _VOL_POINTS 一致） */

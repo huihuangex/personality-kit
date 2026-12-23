@@ -6,8 +6,8 @@
  *   / computeVolume(822-888) / computeEffortEfficiency(898-960)
  * 正确性由 tests/golden.test.ts 的 golden 回归保证（对照 optimized_params.txt v8e）。
  */
-import type { AffinityResult, AffinityVerdict, Mbti, PersonParams, PropulsionAxis, Temperament, Vec3 } from './types';
-import { type FunctionName } from './constants';
+import type { AffinityResult, AffinityVerdict, Mbti, PersonParams, PropulsionAxis, Temperament, Vec3 } from './types.js';
+import { type FunctionName } from './constants.js';
 /** 人生包络 B(s) = 4s(1-s)，仅作用于 P 人（公理 3） */
 export declare function envelope(s: number): number;
 /**

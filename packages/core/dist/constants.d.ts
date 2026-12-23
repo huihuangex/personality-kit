@@ -5,7 +5,7 @@
  * 是 formulas.ts 的唯一参数来源，禁止在别处重复定义。
  * Update: v0.1.0 移植自 人格理论/backend/common.py（第 34-380 行）
  */
-import type { Mbti } from './types';
+import type { Mbti } from './types.js';
 /** 认知功能名 */
 export type FunctionName = 'Te' | 'Ti' | 'Fe' | 'Fi' | 'Ni' | 'Ne' | 'Se' | 'Si';
 /** 推进轴基准长度 */

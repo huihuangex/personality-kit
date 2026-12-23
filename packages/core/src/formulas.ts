@@ -6,14 +6,14 @@
  *   / computeVolume(822-888) / computeEffortEfficiency(898-960)
  * 正确性由 tests/golden.test.ts 的 golden 回归保证（对照 optimized_params.txt v8e）。
  */
-import type { AffinityResult, AffinityVerdict, Mbti, PersonParams, PropulsionAxis, Temperament, Vec3 } from './types';
+import type { AffinityResult, AffinityVerdict, Mbti, PersonParams, PropulsionAxis, Temperament, Vec3 } from './types.js';
 
 import {
   ALL_TYPES, FI_CLOSURE_BOOST, FUNCTION_STACKS, FUNC_HALF_WEIGHT, J_TYPES, L, BETA, NSE_XY_SCALE,
   NI_PROPAGATION_LOSS, OMEGA, PERCEPTION_FUNCS, PT_TYPES, SPIRAL, THETAS_RAD, WEIGHTS,
   type FunctionName,
-} from './constants';
-import { angleDeg, applyMatrix, rotationMatrix, type Mat3 } from './vectors';
+} from './constants.js';
+import { angleDeg, applyMatrix, rotationMatrix, type Mat3 } from './vectors.js';
 
 /** 轨迹采样点数（与 Python 端 N_POINTS 一致） */
 const TRAJ_POINTS = 1500;

@@ -5,9 +5,25 @@
 螺线模块按需加载，避免 `python -m personality_kit.spiral_traces` 触发 repeated-import 警告。
 """
 from . import common
+from .crit import (
+    CRIT_BUDGET,
+    CRIT_INDEPENDENCE,
+    CRIT_PROFILE,
+    CRIT_RATE_NEUTRAL,
+    CRIT_RISK,
+    CRIT_WINDOW,
+    crit_for,
+)
 
 __all__ = [
     'common',
+    'CRIT_BUDGET',
+    'CRIT_INDEPENDENCE',
+    'CRIT_PROFILE',
+    'CRIT_RATE_NEUTRAL',
+    'CRIT_RISK',
+    'CRIT_WINDOW',
+    'crit_for',
     'COLOR_MAP',
     'PARAMS_FILE',
     'build_all_traces',
