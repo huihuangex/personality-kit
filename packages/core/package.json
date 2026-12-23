@@ -1,0 +1,30 @@
+{
+  "name": "@huihuangex/personality-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "personality-kit 纯逻辑核心：人格理论公式（v8e 冻结参数）+ 类型契约",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./constants": {
+      "types": "./dist/constants.d.ts",
+      "import": "./dist/constants.js"
+    },
+    "./vectors": {
+      "types": "./dist/vectors.d.ts",
+      "import": "./dist/vectors.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

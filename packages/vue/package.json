@@ -1,0 +1,29 @@
+{
+  "name": "@huihuangex/personality-vue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "personality-kit Vue 3 三维成就螺线壳，宿主提供 plotly.js",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build && vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@huihuangex/personality-core": "workspace:*"
+  },
+  "peerDependencies": {
+    "plotly.js": "^4.3.0",
+    "vue": "^3.5.0"
+  }
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personality-kit-py"
+version = "0.1.0"
+description = "MBTI 人格理论公式与三维成就螺线数据生成（v8e 冻结参数）"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.20"]
+
+[project.optional-dependencies]
+html = ["plotly>=5.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["personality_kit*"]
+
+[tool.setuptools.package-data]
+personality_kit = ["data/*.txt"]

@@ -1,0 +1,25 @@
+{
+  "name": "personality-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "跨项目人格理论公共层：纯 TS 公式、Vue 三维螺线壳、Python 公式与 Plotly 螺线数据",
+  "packageManager": "pnpm@11.3.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run",
+    "test:py": "python -m pytest packages/python/tests -q"
+  },
+  "devDependencies": {
+    "@types/plotly.js": "^3.0.15",
+    "@vitejs/plugin-vue": "^6.0.10",
+    "@vue/test-utils": "^2.5.1",
+    "jsdom": "^30.1.3",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.4",
+    "vitest": "^5.0.5",
+    "vue": "^3.5.44",
+    "vue-tsc": "^3.3.13"
+  }
+}
