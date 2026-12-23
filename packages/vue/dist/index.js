@@ -70,10 +70,7 @@ function f(e = {}) {
 	};
 }
 // src/SpiralChart.vue?vue&type=script&setup=true&lang.ts
-var p = { class: "pk-spiral__head" }, m = { class: "pk-spiral__title" }, h = { class: "pk-spiral__hint" }, g = { class: "pk-spiral__body" }, _ = {
-	key: 0,
-	class: "pk-spiral__overlay"
-}, v = /*#__PURE__*/ ((e, t) => {
+var p = { class: "pk-spiral__head" }, m = { class: "pk-spiral__title" }, h = { class: "pk-spiral__hint" }, g = { class: "pk-spiral__body" }, _ = /*#__PURE__*/ ((e, t) => {
 	let n = e.__vccOpts || e;
 	for (let [e, r] of t) n[e] = r;
 	return n;
@@ -84,41 +81,45 @@ var p = { class: "pk-spiral__head" }, m = { class: "pk-spiral__title" }, h = { c
 		title: { default: "成就螺线（3D）" },
 		hint: { default: "拖动旋转 · 滚轮缩放 · 悬停查看" },
 		overlay: { default: null },
+		overlayClass: { default: "pk-spiral__overlay" },
 		dark: {
 			type: Boolean,
 			default: void 0
 		}
 	},
 	setup(r) {
-		let v = r, y = l(null), b = null, x = !1;
-		async function S() {
-			b ||= (await import("plotly.js/dist/plotly.min.js")).default;
+		let _ = r, v = l(null), y = null, b = !1;
+		async function x() {
+			y ||= (await import("plotly.js/dist/plotly.min.js")).default;
 		}
-		async function C() {
-			y.value && x && (await S(), b && x && y.value && await b.react(y.value, v.traces, f({ dark: v.dark }), {
+		async function S() {
+			v.value && b && (await x(), y && b && v.value && await y.react(v.value, _.traces, f({ dark: _.dark }), {
 				displaylogo: !1,
 				responsive: !0
 			}));
 		}
-		d(() => v.traces, () => void C()), d(() => v.dark, () => void C());
-		let w = typeof window < "u" ? window.matchMedia("(prefers-color-scheme: dark)") : null;
-		function T() {
-			C();
+		d(() => _.traces, () => void S()), d(() => _.dark, () => void S());
+		let C = typeof window < "u" ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+		function w() {
+			S();
 		}
-		let E = null;
+		let T = null;
 		return o(() => {
-			x = !0, C(), typeof ResizeObserver < "u" && y.value && (E = new ResizeObserver(() => {
-				x && y.value && b && b.Plots.resize(y.value);
-			}), E.observe(y.value)), w?.addEventListener("change", T);
+			b = !0, S(), typeof ResizeObserver < "u" && v.value && (T = new ResizeObserver(() => {
+				b && v.value && y && y.Plots.resize(v.value);
+			}), T.observe(v.value)), C?.addEventListener("change", w);
 		}), s(() => {
-			w?.removeEventListener("change", T);
+			C?.removeEventListener("change", w);
 		}), a(() => {
-			x = !1, E?.disconnect(), y.value && b && b.purge(y.value);
+			b = !1, T?.disconnect(), v.value && y && y.purge(v.value);
 		}), (a, o) => (c(), t("section", { class: i(["pk-spiral", { "pk-spiral--dark": r.dark }]) }, [n("header", p, [n("span", m, u(r.title), 1), n("span", h, u(r.hint), 1)]), n("div", g, [n("div", {
 			ref_key: "plotEl",
-			ref: y,
+			ref: v,
 			class: "pk-spiral__plot"
-		}, null, 512), r.overlay ? (c(), t("div", _, u(r.overlay), 1)) : e("", !0)])], 2));
+		}, null, 512), r.overlay ? (c(), t("div", {
+			key: 0,
+			class: i(["pk-spiral__overlay", r.overlayClass])
+		}, u(r.overlay), 3)) : e("", !0)])], 2));
 	}
-}), [["__scopeId", "data-v-d5e94f24"]]);
-export { v as SpiralChart, f as baseLayout };
+}), [["__scopeId", "data-v-38599bc8"]]);
+export { _ as SpiralChart, f as baseLayout };

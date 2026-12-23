@@ -19,12 +19,15 @@ const props = withDefaults(defineProps<{
   hint?: string;
   /** 非空时显示遮罩文案（未选中 / 计算中 / 错误），由宿主决定语义 */
   overlay?: string | null;
+  /** 遮罩选择器类名（供宿主的 E2E 钩子复用） */
+  overlayClass?: string;
   /** 显式指定暗色；不传则跟随 html.dark */
   dark?: boolean;
 }>(), {
   title: '成就螺线（3D）',
   hint: '拖动旋转 · 滚轮缩放 · 悬停查看',
   overlay: null,
+  overlayClass: 'pk-spiral__overlay',
   dark: undefined,
 });
 
@@ -91,7 +94,7 @@ onBeforeUnmount(() => {
     </header>
     <div class="pk-spiral__body">
       <div ref="plotEl" class="pk-spiral__plot"></div>
-      <div v-if="overlay" class="pk-spiral__overlay">{{ overlay }}</div>
+      <div v-if="overlay" :class="['pk-spiral__overlay', overlayClass]">{{ overlay }}</div>
     </div>
   </section>
 </template>
