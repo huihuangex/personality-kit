@@ -3,7 +3,7 @@
 跨项目人格理论公共层：公式（v8e 冻结参数）+ 三维成就螺线数据与浏览器渲染壳。
 参照 `canvas-kit` 的多包单仓模式，**Web 线与 Python 线各自发版**：
 
-- Web 线：`v0.1.1` → `@huihuangex/personality-core`、`@huihuangex/personality-vue`
+- Web 线：`v0.1.2` → `@huihuangex/personality-core`、`@huihuangex/personality-vue`
 - Python 线：`py-v0.1.0` → `personality-kit-py`
 
 ## 包结构
@@ -21,8 +21,8 @@ packages/
 Web：
 
 ```json
-"@huihuangex/personality-core": "github:huihuangex/personality-kit#v0.1.1&path:/packages/core",
-"@huihuangex/personality-vue": "github:huihuangex/personality-kit#v0.1.1&path:/packages/vue"
+"@huihuangex/personality-core": "github:huihuangex/personality-kit#v0.1.2&path:/packages/core",
+"@huihuangex/personality-vue": "github:huihuangex/personality-kit#v0.1.2&path:/packages/vue"
 ```
 
 宿主入口需引入一次样式：`@huihuangex/personality-vue/style.css`。
